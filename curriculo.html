@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Pedro Soares Ruffo</title>
+    <link rel="icon" type="image/png" href="img/logosite.png">
+    <link rel="stylesheet" href="stylecurriculo.css">
+</head>
+<body>
+
+    <header>
+    <h1>Currículo - Pedro Soares Ruffo</h1>
+    </header>
+    
+    <header>
+        <nav>
+
+            <a href="objetivos.html">Objetivos(aprofundado)</a>
+            <a href="index.html">Principal</a>
+            <a href="curriculo.html">Currículo</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>CONTATO</h2>
+            <ul>
+                <li>(43) 99144-3083</li>
+                <li>psruffo6@gmail.com</li>
+                <li>Londrina - PR</li>
+                <li>Rua Iochihal Kawahisa 51 - Império do Sol, CEP 86073-720</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>RESUMO PROFISSIONAL</h2>
+
+            <p>
+                Estudante de Engenharia de Software, em desenvolvimento na área
+                de tecnologia, com conhecimentos em Java, lógica de programação,
+                Programação Orientada a Objetos e Git. Possuo experiência
+                profissional nas áreas administrativa e financeira, com
+                histórico de organização, responsabilidade e atendimento ao cliente.
+                Participei do Solveathon SESCAP 2026, conquistando o 2º lugar
+                com a equipe REAL TECH. Atualmente busco oportunidades para
+                ampliar minha experiência prática em desenvolvimento de sistemas.
+            </p>
+        </section>
+
+        <section>
+            <h2>COMPETÊNCIAS TÉCNICAS</h2>
+
+            <h3>Java</h3>
+            <p>Trainee / em desenvolvimento</p>
+
+            <h3>Git</h3>
+            <p>Iniciante / Intermediário</p>
+
+            <ul>
+                <li>Lógica de Programação</li>
+                <li>Programação Orientada a Objetos</li>
+                <li>Pacote Office</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>COMPETÊNCIAS PROFISSIONAIS</h2>
+
+            <ul>
+                <li>Organização de documentos</li>
+                <li>Rotinas administrativas</li>
+                <li>Rotinas financeiras</li>
+                <li>Cadastro de clientes</li>
+                <li>Controle de caixa</li>
+                <li>Baixa de boletos</li>
+                <li>Atendimento ao cliente</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>EXPERIÊNCIA PROFISSIONAL</h2>
+
+            <h3>Jovem Aprendiz — Rádio Alvorada Londrina</h3>
+            <p>Auxiliar Administrativo • Período Vespertino • 16 meses</p>
+
+            <ul>
+                <li>Apoio às rotinas administrativas, incluindo organização de documentos e lançamentos administrativos.</li>
+                <li>Atendimento ao público e suporte a diferentes áreas da empresa.</li>
+                <li>Trabalho em equipe, com foco em responsabilidade e organização.</li>
+            </ul>
+
+            <h3>Freelancer — TheBest Açaí</h3>
+            <p>Período Integral</p>
+
+            <h3>Auxiliar Administrativo e Financeiro — Mavilux</h3>
+            <p>Período Integral</p>
+
+            <ul>
+                <li>Organização de arquivos e documentos, com apoio às rotinas administrativas e financeiras do setor.</li>
+                <li>Controle de caixa e baixa de boletos.</li>
+                <li>Cadastro de clientes, etiquetamento e atendimento ao cliente.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>PROJETOS E CONQUISTAS</h2>
+
+            <h3>Solveathon SESCAP 2026 — 2º Lugar</h3>
+            <p>Equipe REAL TECH</p>
+
+            <ul>
+                <li>Desenvolvimento de solução tecnológica em equipe voltada à Reforma Tributária do Consumo, com foco em simulação tributária e precificação.</li>
+                <li>Participação nas etapas de ideação, validação, prototipação e apresentação (pitch) do projeto.</li>
+            </ul>
+
+            <p>
+                <a href="https://real-tech-project.vercel.app/" target="_blank">
+                    Projeto REAL TECH
+                </a>
+            </p>
+        </section>
+
+        <section>
+            <h2>FORMAÇÃO ACADÊMICA</h2>
+
+            <h3>Engenharia de Software</h3>
+            <p>UNIFIL — Londrina, PR | Cursando</p>
+
+            <h3>Ensino Médio</h3>
+            <p>Colégio Estadual Barão do Rio Branco — Londrina, PR | Completo — 2025</p>
+        </section>
+
+        <section>
+            <h2>CURSOS</h2>
+
+            <h3>Introdução ao Mercado de Trabalho</h3>
+            <p>SETA</p>
+
+            <h3>Informática Completa Presencial</h3>
+            <p>CEBRAC — Pacote Office</p>
+            <p>Início em outubro de 2023</p>
+        </section>
+
+    </main>
+
+    <script>
+        /* Botão de voltar ao início */
+        var botao = document.createElement("button");
+        botao.textContent = "⬆⬆";
+        botao.title = "Ir para o início";
+        botao.style.cssText = "position:fixed; bottom:20px; right:20px; width:60px; height:60px; border:none; border-radius:50%; background:#c8102e; color:#fff; font-size:18px; cursor:pointer; display:none;";
+        document.body.appendChild(botao);
+
+        window.addEventListener("scroll", function () {
+            botao.style.display = window.scrollY > 300 ? "block" : "none";
+        });
+
+        botao.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+    </script>
+
+</body>
+</html>

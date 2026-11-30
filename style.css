@@ -1,0 +1,308 @@
+body {
+    background-color: #340d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.faixa {
+    display: none;
+}
+
+nav {
+    background-color: #222222;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #c8102e;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    background-color: #370e0e;
+    padding: 10px 18px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #e31837;
+}
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 50px;
+    background-color: #181818;
+    color: white;
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+h1 {
+    font-size: 52px;
+    color: #e31837;
+}
+
+.apresentacao h3 {
+    color: #cccccc;
+}
+
+.dados {
+    background-color: #292929;
+    padding: 15px;
+    border-left: 5px solid #c8102e;
+    margin-top: 25px;
+    border-radius: 5px;
+}
+
+.dados strong {
+    color: #e31837;
+}
+
+.retrato img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border: 5px solid #c8102e;
+    border-radius: 8px;
+}
+
+section {
+    padding: 40px;
+    margin: 20px;
+    border-top: 4px solid #c8102e;
+    color: white;
+}
+
+h2 {
+    color: #e31837;
+    font-size: 32px;
+    border-bottom: 3px solid #c8102e;
+    padding-bottom: 10px;
+}
+
+.historia {
+    background-color: white;
+    color: #222222;
+    padding: 25px;
+    border-left: 5px solid #c8102e;
+    border-radius: 8px;
+}
+
+.historia p {
+    line-height: 1.7;
+}
+
+.objetivo {
+    background-color: #eeeeee;
+    color: #222222;
+    padding: 15px;
+    border-left: 5px solid #c8102e;
+    font-weight: bold;
+}
+
+.paixoes {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    color: #222222;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #c8102e;
+}
+
+.item img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.item div {
+    flex: 1;
+}
+
+.item h3 {
+    color: #c8102e;
+    font-size: 25px;
+    text-align: left;
+    margin-top: 0;
+}
+
+.legenda {
+    color: #777777;
+    font-size: 14px;
+}
+
+#conquistas {
+    background-color: #181818;
+    border-top: 6px solid #c8102e;
+    border-bottom: 6px solid #c8102e;
+}
+
+#conquistas h2 {
+    color: white;
+    border-bottom: 3px solid #c8102e;
+}
+
+.conquista {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #292929;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid #c8102e;
+}
+
+.conquista img {
+    width: 45%;
+    border-radius: 8px;
+    border: 3px solid white;
+}
+
+.texto-conquista h3 {
+    color: #e31837;
+    font-size: 28px;
+}
+
+.texto-conquista p {
+    line-height: 1.7;
+}
+
+.premio {
+    background-color: #c8102e;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.premio p {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.premio h3 {
+    color: white;
+    font-size: 30px;
+    margin: 5px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.galeria div {
+    background-color: white;
+    color: #222222;
+    padding: 10px;
+    border-radius: 8px;
+    width: 200px;
+    border-bottom: 4px solid #c8102e;
+}
+
+.galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+img {
+    transition: 0.5s;
+}
+
+img:hover {
+    opacity: 0.85;
+}
+
+footer {
+    background-color: #111111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-top: 6px solid #c8102e;
+}
+
+footer strong {
+    color: #e31837;
+}
+
+footer a {
+    display: inline-block;
+    background-color: #c8102e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #c8102e;
+}
+
+footer a:hover {
+    background-color: #370e0e;
+    color: white;
+    border: 2px solid #e31837;
+}
+
+@media (max-width: 700px) {
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .item h3 {
+        text-align: center;
+    }
+
+    .conquista {
+        flex-direction: column;
+    }
+
+    .conquista img {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    .retrato img {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
